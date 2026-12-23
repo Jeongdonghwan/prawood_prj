@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env
+.env.*
+__pycache__/
+tsconfig.tsbuildinfo
+.deploy.git/
+public/og/
+build.log
+# 점검 보고서·작업 자료
+CHECK-REPORT-DATA.md
+CROSS-CHECK.md
+*_rows.json
