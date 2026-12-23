@@ -4,7 +4,7 @@ import { meta, CONTENTS_URL, hubUrl, postUrl } from '../../../../lib/site';
 import { breadcrumb, itemList, webPage } from '../../../../lib/jsonld';
 import { Crumbs, JsonLd } from '../../../../components/Common';
 
-const M = { title: '지역별 커튼·블라인드 부산·대구·광주·대전·경기·인천·서울 시·군·구 찾기', description: `지역별 커튼·블라인드 찾기. 시·도 ${SIDOS.length}곳과 시·군·구별 K-apt 단지 수·사용승인 연도를 표로 싣고 암막커튼·롤스크린 글로 이어집니다.`, path: CONTENTS_URL, og: 'contents' };
+const M = { title: '지역별 커튼·블라인드 부산·대구·광주·대전·경기·인천·서울 시·군·구별', description: `지역별 커튼·블라인드 찾기. 시·도 ${SIDOS.length}곳과 시·군·구별 K-apt 단지 수·사용승인 연도를 표로 싣고 암막커튼·롤스크린 글로 이어집니다.`, path: CONTENTS_URL, og: 'contents' };
 export const metadata = meta(M);
 export default function Page() {
   const crumbs = [{ name: '홈', path: '/' }, { name: '지역별 커튼', path: CONTENTS_URL }];

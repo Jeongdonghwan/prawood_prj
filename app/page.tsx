@@ -3,7 +3,7 @@ import { meta, hubUrl, postUrl, CONTENTS_URL, GALLERY_URL, QA_URL, SHOWROOM_URL 
 import { itemList, webSite } from '../lib/jsonld';
 import { JsonLd, SecHead } from '../components/Common';
 
-const M = { title: '부산·대구·대전·전주·청주·수원 커튼·암막커튼·블라인드·롤스크린', description: '부산·대구·대전·전주·청주·수원·인천·서울 커튼·블라인드. 지역 단지의 입주 연도·층수·복도 유형에 맞춰 암막커튼·롤스크린·콤비블라인드를 고릅니다.', path: '/', og: 'home' };
+const M = { title: '부산·대구·대전·전주·청주·수원 커튼·암막커튼·블라인드·롤스크린', description: '부산·대구·대전·수원·인천·서울 커튼·블라인드. 지역 단지의 입주 연도·층수·복도 유형에 맞춰 암막커튼·롤스크린·콤비블라인드를 고릅니다.', path: '/', og: 'home' };
 export const metadata = meta(M);
 const KINDS = ['암막커튼', '쉬폰커튼', '롤스크린', '콤비블라인드', '우드블라인드', '버티컬블라인드'];
 export default function Home() {

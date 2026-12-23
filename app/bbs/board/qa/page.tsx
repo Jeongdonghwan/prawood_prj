@@ -7,7 +7,7 @@ import { Crumbs, JsonLd } from '../../../../components/Common';
 const first = (t: string) => (t.match(/^.*?[.?!](?=\s|$)/) || [t])[0];
 const seen = new Set<string>();
 const QS = POSTS.flatMap((p) => { const f = p.faq.find((x) => !seen.has(x.q) && !seen.has(first(x.a))); if (!f) return []; seen.add(f.q); seen.add(first(f.a)); return [{ p, q: f.q, a: first(f.a) }]; });
-const M = { title: '커튼·블라인드 질문과 답변 암막커튼·레일·실측·세탁·콤비블라인드', description: `커튼·블라인드 질문과 답변 ${QS.length}가지. 암막커튼 단계, 레일과 커튼박스, 창 실측, 세탁, 콤비블라인드·롤스크린 고르는 법을 지역별 글과 함께 봅니다.`, path: QA_URL, og: 'qa' };
+const M = { title: '커튼·블라인드 질문과 답변 암막커튼·레일·실측·세탁·콤비블라인드', description: `커튼·블라인드 질문과 답변 ${QS.length}가지. 암막커튼 단계, 레일과 커튼박스, 창 실측, 세탁, 콤비블라인드·롤스크린 고르는 법.`, path: QA_URL, og: 'qa' };
 export const metadata = meta(M);
 export default function Page() {
   const crumbs = [{ name: '홈', path: '/' }, { name: '질문과 답변', path: QA_URL }];

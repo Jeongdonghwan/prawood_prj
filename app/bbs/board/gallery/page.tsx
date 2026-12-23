@@ -4,7 +4,7 @@ import { meta, GALLERY_URL, postUrl } from '../../../../lib/site';
 import { breadcrumb, itemList, webPage } from '../../../../lib/jsonld';
 import { Crumbs, JsonLd, PostLinks } from '../../../../components/Common';
 
-const M = { title: '전국 커튼·블라인드·암막커튼·롤스크린·콤비블라인드 지역별 글', description: `전국 커튼·블라인드 지역별 글 ${POSTS.length}편. 부산·대구·광주·대전·수원·인천·서울의 단지 연식과 층수에 맞춰 암막커튼·롤스크린·콤비블라인드 고르는 법.`, path: GALLERY_URL, og: 'gallery' };
+const M = { title: '전국 커튼·블라인드·암막커튼·롤스크린·콤비블라인드 지역별 글', description: `전국 커튼·블라인드 지역별 글 ${POSTS.length}편. 부산·대구·대전·인천·서울의 단지 연식과 층수에 맞춰 암막커튼·롤스크린·콤비블라인드 고르는 법.`, path: GALLERY_URL, og: 'gallery' };
 export const metadata = meta(M);
 export default function Page() {
   const crumbs = [{ name: '홈', path: '/' }, { name: '커튼·블라인드 글', path: GALLERY_URL }];
