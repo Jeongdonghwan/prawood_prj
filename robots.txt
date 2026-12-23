@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /*?_rsc=
+Disallow: /*&page=
+Disallow: /*&sst=
+Disallow: /*&sod=
+
+Sitemap: https://www.prawood.co.kr/sitemap.xml
