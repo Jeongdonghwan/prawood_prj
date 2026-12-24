@@ -6,8 +6,8 @@ export const PUBLISHED = '2026-12-23'; // 글 게시일
 export const UPDATED = '2026-12-23';   // 최종 수정 = 사이트맵 lastmod = 화면 날짜 = JSON-LD dateModified
 // 전화·상담 창구: 정해지면 여기에 넣는다. 비어 있으면 화면·구조화 데이터에 아무것도 나오지 않는다(지어내지 않는다).
 export const CONTACT = { phone: '', kakao: '' };
-export const NAVER_VERIFY = '';
-export const GOOGLE_VERIFY = '';
+export const NAVER_VERIFY = 'b0c7bbb54dc0a2fea4aec0e7a2508e87d3e30d50';
+export const GOOGLE_VERIFY = 'o4mi6MRV0L0hNiAvwK1-57YcZwlgelK1pcH6fmL8pqk';
 
 // 예전 주소 꼴(그누보드)을 그대로 쓴다. 빌드 파일은 /bbs/board/<게시판>[/<번호>].html, nginx 가 물음표 값으로 고른다.
 export const postUrl = (id: number) => `/bbs/board.php?bo_table=gallery&wr_id=${id}`;
