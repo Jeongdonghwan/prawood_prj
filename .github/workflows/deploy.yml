@@ -19,7 +19,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: npm }
       - run: npm ci
-      - run: sudo apt-get install -y -q fonts-noto-cjk fonts-noto-cjk-extra python3-pil
+      - run: sudo apt-get install -y -q fonts-noto-cjk python3-pil
+        timeout-minutes: 5
       - name: build + push deploy
         run: |
           git config user.name deploy-bot
